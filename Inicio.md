@@ -9,4 +9,6 @@ Para correr la aplicación de manera local o en un servidor, inicialmente se nec
 1. Descargar el proyecto o clonarlo directamente a su ordenador.
 2. Por la terminal acceder al directorio de socialheart y ejecutar el comando `bundle install` para instalar las gemas.
 
-Gemas adicionales que se utilizaron en el proyecto
+[Gemas adicionales](https://github.com/gartec/socialheart-datamining/wiki/Gemas-adicionales) que se utilizaron en el proyecto.
+
+Lista completa de gemas utilizadas: [Gemfile](https://github.com/gartec/socialheart-datamining/blob/master/Gemfile)
