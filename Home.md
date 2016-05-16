@@ -14,4 +14,4 @@ Para correr la aplicación de manera local o en un servidor, inicialmente se nec
 Lista completa de gemas utilizadas: [Gemfile](https://github.com/gartec/socialheart-datamining/blob/master/Gemfile)
 
 ## **Base de datos**
-[Gráfico de la Base de datos](https://github.com/gartec/socialheart-datamining/wiki/Base-de-datos)
+[Gráfico de la Base de datos](https://github.com/gartec/socialheart-datamining/wiki/Base-de-datos-(MER))
