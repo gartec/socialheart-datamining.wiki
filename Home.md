@@ -32,5 +32,6 @@ Lista completa de gemas utilizadas: [Gemfile](https://github.com/gartec/socialhe
 ## Omniauth
 Para cambiar los identificadores y claves de las aplicaciones, editar [config/initializers/omniauth.rb](https://github.com/gartec/socialheart-datamining/blob/master/config/initializers/omniauth.rb).
 
-## Autenticación
-[Proceso de autenticación](https://github.com/gartec/socialheart-datamining/wiki/Diagrama-de-autenticacion)
+## Procesos
+* [Autenticación](https://github.com/gartec/socialheart-datamining/wiki/Diagramas-de-procesos#proceso-de-autenticaci%C3%B3n)
+* [Obtención de datos](https://github.com/gartec/socialheart-datamining/wiki/Diagramas-de-procesos#proceso-de-obtenci%C3%B3n-de-datos)
