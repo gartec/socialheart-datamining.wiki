@@ -18,7 +18,7 @@
 
 5. **Volver a ejecutar el shell**
 
-exec $SHELL
+ `exec $SHELL`
 
 6. **Instalación de ruby-build**
 
