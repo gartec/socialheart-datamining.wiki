@@ -8,23 +8,21 @@
 
 3. **Configuración del archivo .bashrc**
 
- `nano ~/.bashrc` <- Abrir archivo
+ **Abrir archivo:** `nano ~/.bashrc`
 
-4. **Agregar al inicio del archivo .bashrc**
+ **Agregar al inicio del archivo .bashrc:**
 
  `export PATH="$HOME/.rbenv/bin:$PATH"`
 
  `eval "$(rbenv init -)"`
 
-5. **Volver a ejecutar el shell**
+ **Volver a ejecutar el shell:** `exec $SHELL`
 
- `exec $SHELL`
-
-6. **Instalación de ruby-build**
+4. **Instalación de ruby-build**
 
  `git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
 
-7. **Elección de la versión de ruby, instalación y configuración**
+5. **Elección de la versión de ruby, instalación y configuración**
 
  `rbenv install -l`
 
@@ -34,12 +32,12 @@
 
  `rbenv rehash`
 
-8. **Instalar gema bundler**
+6. **Instalar gema bundler**
 
  `gem install bundler --no-ri --no-rdoc`
 
  `rbenv rehash`
 
-9. **Salir de usuario Deploy**
+7. **Salir de usuario Deploy**
 
  `exit`
