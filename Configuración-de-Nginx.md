@@ -50,3 +50,11 @@
  `  keepalive_timeout 10;`
 
  `}`
+
+3. Habilitación del sitio
+
+ `sudo ln -s /etc/nginx/sites-available/socialheart /etc/nginx/sites-enabled/socialheart`
+
+4. Inicio servicio Nginx
+
+ `sudo service nginx start`
