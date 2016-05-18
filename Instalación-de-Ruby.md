@@ -28,13 +28,11 @@
 
  `rbenv install -l`
 
- `rbenv install 2.1.4`
+ `rbenv install 2.2.1`
 
- `rbenv global 2.1.4`
+ `rbenv global 2.2.1`
 
  `rbenv rehash`
-
- `ruby -v`
 
 8. **Instalar gema bundler**
 
