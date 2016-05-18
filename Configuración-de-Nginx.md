@@ -14,7 +14,7 @@
 
  `server {`
 
- `  listen 80 default deferred;`
+ `  listen 8080 default deferred;`
 
  `  server_name socialheart.espol.edu.ec;`
 
