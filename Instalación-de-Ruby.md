@@ -13,9 +13,11 @@
 4. **Agregar al inicio del archivo .bashrc**
 
  `export PATH="$HOME/.rbenv/bin:$PATH"`
+
  `eval "$(rbenv init -)"`
 
 5. **Volver a ejecutar el shell**
+
 exec $SHELL
 
 6. **Instalación de ruby-build**
