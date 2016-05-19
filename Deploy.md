@@ -7,7 +7,7 @@
 ## Deployment
 * **Capistrano 3**
 
-## Procedimiento realizado
+## Instalación de software y configuración de servicios
 1. [Instalación de software y paquetes](https://github.com/gartec/socialheart-datamining/wiki/Instalaci%C3%B3n-de-software-y-paquetes) 
 2. [Instalación de Ruby](https://github.com/gartec/socialheart-datamining/wiki/Instalaci%C3%B3n-de-Ruby)
 3. [Configuración de Postgres](https://github.com/gartec/socialheart-datamining/wiki/Configuraci%C3%B3n-de-Postgres)
