@@ -10,7 +10,8 @@
 ## Conexión al servidor (vía ssh, solo dentro de la red de Espol)
 
  `ssh diego@200.10.147.248`
- contraseña: `diego@esp0L`
+
+ contraseña: `*******`
 
 ## Instalación de software y configuración de servicios
 1. [Instalación de software y paquetes](https://github.com/gartec/socialheart-datamining/wiki/Instalaci%C3%B3n-de-software-y-paquetes) 
