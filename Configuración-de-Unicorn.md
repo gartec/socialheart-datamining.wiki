@@ -156,7 +156,7 @@
 
  `  esac`
 
-2. Dar permisos al script unicorn_socialheart
+2. **Dar permisos al script unicorn_socialheart**
 
  `sudo chmod 755 /etc/init.d/unicorn_socialheart`
 
