@@ -1,43 +1,44 @@
-1. **Cambio de usuario**
+**1. Cambio de usuario**
 
- `sudo su - deploy`
+    sudo su - deploy
 
-2. **Instalación de rbenv**
+**2. Instalación de rbenv**
  
- `git clone https://github.com/sstephenson/rbenv.git ~/.rbenv`
+    git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
 
-3. **Configuración del archivo .bashrc**
+**3. Configuración del archivo .bashrc**
 
- **Abrir archivo:** `nano ~/.bashrc`
+* Abrir archivo: `nano ~/.bashrc`
 
- **Agregar al inicio del archivo .bashrc:**
+* Agregar al inicio del archivo .bashrc:
 
- `export PATH="$HOME/.rbenv/bin:$PATH"`
+```
+  export PATH="$HOME/.rbenv/bin:$PATH"
+  eval "$(rbenv init -)"
+```
 
- `eval "$(rbenv init -)"`
+* Volver a ejecutar el shell: `exec $SHELL`
 
- **Volver a ejecutar el shell:** `exec $SHELL`
+**4. Instalación de ruby-build**
 
-4. **Instalación de ruby-build**
+    git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 
- `git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
+**5. Elección de la versión de ruby, instalación y configuración**
 
-5. **Elección de la versión de ruby, instalación y configuración**
+```
+rbenv install -l
+rbenv install 2.2.1
+rbenv global 2.2.1
+rbenv rehash
+```
 
- `rbenv install -l`
+**6. Instalar gema bundler**
 
- `rbenv install 2.2.1`
+```
+gem install bundler --no-ri --no-rdoc
+rbenv rehash
+```
 
- `rbenv global 2.2.1`
+**7. Salir de usuario Deploy**
 
- `rbenv rehash`
-
-6. **Instalar gema bundler**
-
- `gem install bundler --no-ri --no-rdoc`
-
- `rbenv rehash`
-
-7. **Salir de usuario Deploy**
-
- `exit`
+    exit
