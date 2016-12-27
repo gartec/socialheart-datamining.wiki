@@ -35,19 +35,25 @@ Por último escribir en la terminal `rake secret`, esto no retornará una clave.
 
 Una vez ya conectados en el servidor abrimos un archivo para editar.
 
- `sudo nano /home/deploy/.bashrc`
+    sudo nano /home/deploy/.bashrc
 
 Dentro agregar debajo de las dos primeras líneas lo siguiente:
 
- `export SECRET_KEY_BASE=LLAVE_OBTENIDA`
+    export SECRET_KEY_BASE=LLAVE_OBTENIDA
 
 Para finalizar con la configuración, reiniciamos el servicio de Nginx.
 
- `sudo service nginx restart`
+    sudo service nginx restart
 
 ## Deploy
-1. **Comprobar que haya conexión entre git y el servidor:** `cap production git:check`
+**1. Comprobar que haya conexión entre git y el servidor:**
 
-2. **Comprobar conexión a los directorios del servidor:** `cap production deploy:check`
+    cap production git:check
 
-3. **Deploy:** `cap production deploy`
+**2. Comprobar conexión a los directorios del servidor:**
+
+    cap production deploy:check
+
+**3. Deploy:**
+
+    cap production deploy
